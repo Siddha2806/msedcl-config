@@ -1,0 +1,12 @@
+# Configuration
+build:
+    version: "1.0"
+
+transactions:
+    message: "Welcome to MyBank UAT Yaml CUSTOMER related REST APIs - PROD"
+    contactDetails:
+        name: "Customer UAT"
+        email: "accounts.prod@msedcl.in"
+    onCallSupport:
+        - 99887766
+        - 44556677

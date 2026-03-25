@@ -1,0 +1,12 @@
+# Configuration
+build:
+    version: "1.0"
+
+accounts:
+    message: "Welcome to MyBank UAT Yaml ACCOUNTS related REST APIs - PROD"
+    contactDetails:
+        name: "Accounts Prod"
+        email: "accounts.prod@msedcl.in"
+    onCallSupport:
+        - 99887766
+        - 44556677

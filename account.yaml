@@ -1,0 +1,12 @@
+# Configuration
+build:
+  version: "1.0"       
+
+accounts:
+    message: "Welcome to MyBank ACCOUNT related REST APIs"
+    contactDetails:
+        name: "Amit Sonawane"
+        email: "amit@hotmail.com"
+    onCallSupport:
+        - 9876543210
+        - 1234567890
